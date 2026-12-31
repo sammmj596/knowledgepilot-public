@@ -1,0 +1,197 @@
+{
+ "provenance": "Synthetic two-column page written for this test. It is not taken from any document.",
+ "blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "A synthetic page used only to test column ordering.",
+   "Geometry": {
+    "BoundingBox": {
+     "Left": 0.08,
+     "Top": 0.3,
+     "Width": 0.36,
+     "Height": 0.015
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "reducing storage costs from an engineering perspective.",
+   "Geometry": {
+    "BoundingBox": {
+     "Left": 0.56,
+     "Top": 0.3,
+     "Width": 0.36,
+     "Height": 0.015
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "It has two columns of short prose lines.",
+   "Geometry": {
+    "BoundingBox": {
+     "Left": 0.08,
+     "Top": 0.345,
+     "Width": 0.36,
+     "Height": 0.015
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "The second column starts with that sentence ending.",
+   "Geometry": {
+    "BoundingBox": {
+     "Left": 0.56,
+     "Top": 0.345,
+     "Width": 0.36,
+     "Height": 0.015
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "Each line is plain text with no real source.",
+   "Geometry": {
+    "BoundingBox": {
+     "Left": 0.08,
+     "Top": 0.39,
+     "Width": 0.36,
+     "Height": 0.015
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "Lines keep their text and only their order changes.",
+   "Geometry": {
+    "BoundingBox": {
+     "Left": 0.56,
+     "Top": 0.39,
+     "Width": 0.36,
+     "Height": 0.015
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "The first column reads from top to bottom.",
+   "Geometry": {
+    "BoundingBox": {
+     "Left": 0.08,
+     "Top": 0.435,
+     "Width": 0.36,
+     "Height": 0.015
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "Nothing is added, removed or reworded.",
+   "Geometry": {
+    "BoundingBox": {
+     "Left": 0.56,
+     "Top": 0.435,
+     "Width": 0.36,
+     "Height": 0.015
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "A sentence may continue in the next column.",
+   "Geometry": {
+    "BoundingBox": {
+     "Left": 0.08,
+     "Top": 0.48,
+     "Width": 0.36,
+     "Height": 0.015
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "Row order alone would interleave the two columns.",
+   "Geometry": {
+    "BoundingBox": {
+     "Left": 0.56,
+     "Top": 0.48,
+     "Width": 0.36,
+     "Height": 0.015
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "Here the hyphenated word is split across lines.",
+   "Geometry": {
+    "BoundingBox": {
+     "Left": 0.08,
+     "Top": 0.5249999999999999,
+     "Width": 0.36,
+     "Height": 0.015
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "This is why reading order is corrected.",
+   "Geometry": {
+    "BoundingBox": {
+     "Left": 0.56,
+     "Top": 0.5249999999999999,
+     "Width": 0.36,
+     "Height": 0.015
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "The demo service could en-",
+   "Geometry": {
+    "BoundingBox": {
+     "Left": 0.08,
+     "Top": 0.5700000000000001,
+     "Width": 0.36,
+     "Height": 0.015
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "The last two lines close the page.",
+   "Geometry": {
+    "BoundingBox": {
+     "Left": 0.56,
+     "Top": 0.5700000000000001,
+     "Width": 0.36,
+     "Height": 0.015
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "hance reading comfort from a design standpoint, while also",
+   "Geometry": {
+    "BoundingBox": {
+     "Left": 0.08,
+     "Top": 0.615,
+     "Width": 0.36,
+     "Height": 0.015
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "End of the synthetic page.",
+   "Geometry": {
+    "BoundingBox": {
+     "Left": 0.56,
+     "Top": 0.615,
+     "Width": 0.36,
+     "Height": 0.015
+    }
+   }
+  }
+ ]
+}
